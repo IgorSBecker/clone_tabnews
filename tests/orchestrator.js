@@ -7,6 +7,8 @@ import user from "models/user.js";
 import session from "models/session.js";
 import activation from "models/activation.js";
 
+import webserver from "infra/webserver.js";
+
 const emailHttpUrl = `http://${process.env.EMAIL_HTTP_HOST}:${process.env.EMAIL_HTTP_PORT}`;
 
 async function waitForAllServices() {
